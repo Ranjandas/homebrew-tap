@@ -5,21 +5,21 @@
 class Urumi < Formula
   desc "Real labs and real problems on your own computer, checked automatically"
   homepage "https://urumi.dev/"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.6.0/urumi_0.6.0_darwin_amd64.tar.gz"
-      sha256 "7b12abd48ac6c846498f8f62bbe711aa94482420310388a2031dbffaa3e9d3c2"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.7.0/urumi_0.7.0_darwin_amd64.tar.gz"
+      sha256 "6932ee3b2949abef0d62edd0883f8c57f92b6598e9cda1baa48a09cbdf51b477"
 
       define_method(:install) do
         bin.install "urumi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.6.0/urumi_0.6.0_darwin_arm64.tar.gz"
-      sha256 "5e2ee1170df7ae0f4136fa23dfe82a824e9f028ed8e5b388cefc8931848aad50"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.7.0/urumi_0.7.0_darwin_arm64.tar.gz"
+      sha256 "a62414c637c663b9dcaa4006191211ab93c284d4f69e7ed2056d85a9608b1bed"
 
       define_method(:install) do
         bin.install "urumi"
@@ -29,15 +29,15 @@ class Urumi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.6.0/urumi_0.6.0_linux_amd64.tar.gz"
-      sha256 "89fe3b54fb6db14267a61c9487e2e87d093df27bf25f141cde2c8bcb73e08117"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.7.0/urumi_0.7.0_linux_amd64.tar.gz"
+      sha256 "206ce712696e9c4244fae8d9a906b35a4c910c860032e449938c72ccb9747220"
       define_method(:install) do
         bin.install "urumi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.6.0/urumi_0.6.0_linux_arm64.tar.gz"
-      sha256 "ec637dcd33f06552f93d7f3517858ff2c72afbf68c011b46614f7be8f825dfaa"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.7.0/urumi_0.7.0_linux_arm64.tar.gz"
+      sha256 "de6621c6774804044aacc1833fdbc872f46875b1901b22ed92f7cb89356e7a8e"
       define_method(:install) do
         bin.install "urumi"
       end
