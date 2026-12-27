@@ -5,23 +5,23 @@
 class UrumiDriverKind < Formula
   desc "Urumi driver for scenarios that run Kubernetes in Docker with kind"
   homepage "https://urumi.dev/get-started/install/#add-the-kind-plugin"
-  version "0.9.0"
+  version "0.10.0"
   license "Apache-2.0"
 
   depends_on "kind"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-kind_0.9.0_darwin_amd64.tar.gz"
-      sha256 "5d6c3c58437d5c8640b93999034ad4c336aae2ba22b98139fdcfc9d38bb71c4d"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-kind_0.10.0_darwin_amd64.tar.gz"
+      sha256 "acdb0920b2df1bd0aad8ba0608a12f601b98f2e52fc1af6a2fdb254999ed0b72"
 
       define_method(:install) do
         bin.install "urumi-driver-kind"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-kind_0.9.0_darwin_arm64.tar.gz"
-      sha256 "200cb4632895a6c3f0b3c7d6c59b0f043a0ee3d024e4aed04f2169e7ccc78ace"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-kind_0.10.0_darwin_arm64.tar.gz"
+      sha256 "a96a261d0eab4938795cc96e891603c3660bc3cd5d7151b2e41cc0027422b1cd"
 
       define_method(:install) do
         bin.install "urumi-driver-kind"
@@ -31,15 +31,15 @@ class UrumiDriverKind < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-kind_0.9.0_linux_amd64.tar.gz"
-      sha256 "ce65ee0faa01ea0b45ad553d8ec54b9f0adc34add7405ab08af5ab06be6504bc"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-kind_0.10.0_linux_amd64.tar.gz"
+      sha256 "95725aa64ae5efc57ce8c7cc6e001d47e4a9aebd53a4190959bd5f5c49563ff8"
       define_method(:install) do
         bin.install "urumi-driver-kind"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-kind_0.9.0_linux_arm64.tar.gz"
-      sha256 "0246d7a31164d5ada9d7f1c5dc82541ae294e9a61b49bbb81a1d05d1133dd965"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-kind_0.10.0_linux_arm64.tar.gz"
+      sha256 "13783f24e48d9eb3ecf38bdf14e2e8a3cee09193d6b52528ccc1214972d9ceac"
       define_method(:install) do
         bin.install "urumi-driver-kind"
       end

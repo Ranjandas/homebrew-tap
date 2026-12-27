@@ -5,23 +5,23 @@
 class UrumiDriverMinikube < Formula
   desc "Urumi driver for scenarios that run Kubernetes in a minikube virtual machine"
   homepage "https://urumi.dev/get-started/install/#add-the-minikube-plugin"
-  version "0.9.0"
+  version "0.10.0"
   license "Apache-2.0"
 
   depends_on "minikube"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-minikube_0.9.0_darwin_amd64.tar.gz"
-      sha256 "d7a236b57dfc9de6d77a45068490c95727844e3b1af4ed479618673312747b30"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-minikube_0.10.0_darwin_amd64.tar.gz"
+      sha256 "8b1d58647174f959acccb3e463ecceec24e4f2c1d66ede8fe6b278bb283137c2"
 
       define_method(:install) do
         bin.install "urumi-driver-minikube"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-minikube_0.9.0_darwin_arm64.tar.gz"
-      sha256 "11c549d09dd856ab7ad4fd70ca5626ea8e054ce0b036b2471ba0d87371147fcc"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-minikube_0.10.0_darwin_arm64.tar.gz"
+      sha256 "4d0275f0cf58599a19c2461c440ba1d65d014f042bc8c0da765940866f714361"
 
       define_method(:install) do
         bin.install "urumi-driver-minikube"
@@ -31,15 +31,15 @@ class UrumiDriverMinikube < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-minikube_0.9.0_linux_amd64.tar.gz"
-      sha256 "d776fff6922fe2ad72d34bf4da357483e7ea5fa06fe75744a9490c8395df91c3"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-minikube_0.10.0_linux_amd64.tar.gz"
+      sha256 "51d01a0da61e59f7b065c09c47d6a41b8c4f34d9cc7ea94cf5a5da83e13297c8"
       define_method(:install) do
         bin.install "urumi-driver-minikube"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/urumi/releases/download/v0.9.0/urumi-driver-minikube_0.9.0_linux_arm64.tar.gz"
-      sha256 "ae991e3f47e532ebe9abaae91b5c49406ffbd2b68d3fea36485dfa62fb8756b5"
+      url "https://github.com/Ranjandas/urumi/releases/download/v0.10.0/urumi-driver-minikube_0.10.0_linux_arm64.tar.gz"
+      sha256 "874034ed5acb61220cc43e06f9778b9c81c54514fa287cabc571165deedf6c7a"
       define_method(:install) do
         bin.install "urumi-driver-minikube"
       end
